@@ -10,7 +10,7 @@ struct Vector(Value);
 
 impl Vector {
     fn new() -> Self {
-        Self(serde_json::from_str(include_str!("../tests/v1.json")).unwrap())
+        Self(serde_json::from_str(include_str!("../../protocol/test-vectors/v1.json")).unwrap())
     }
 
     fn keys(&self) -> Keys {
