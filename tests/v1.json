@@ -1,0 +1,25 @@
+{
+  "origin": "https://id.example.test:8443",
+  "key_id": "app-dev-v1",
+  "key_base64": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+  "nonce": "ICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj8",
+  "created": 1780000000,
+  "request": {
+    "path": "/connect/introspect",
+    "body": "client_id=https%3A%2F%2Fexample.test&token=test&token_type_hint=access_token",
+    "type": "application/x-www-form-urlencoded",
+    "digest": "sha-256=:FVQ2St9t8I32XuE4vzafF1fDdGxfYJp8C0xshQJh4I4=:",
+    "signature_input": "sig1=(\"@method\" \"@authority\" \"@path\" \"content-type\" \"content-digest\");created=1780000000;nonce=\"ICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj8\";keyid=\"app-dev-v1\";alg=\"hmac-sha256\"",
+    "base": "\"@method\": POST\n\"@authority\": id.example.test:8443\n\"@path\": /connect/introspect\n\"content-type\": application/x-www-form-urlencoded\n\"content-digest\": sha-256=:FVQ2St9t8I32XuE4vzafF1fDdGxfYJp8C0xshQJh4I4=:\n\"@signature-params\": (\"@method\" \"@authority\" \"@path\" \"content-type\" \"content-digest\");created=1780000000;nonce=\"ICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj8\";keyid=\"app-dev-v1\";alg=\"hmac-sha256\"",
+    "signature": "sig1=:a90/oYh5Tqo9ZOWI5SIePcmtB5MO1RbitLxzlfngc+I=:"
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"active\":false}",
+    "type": "application/json;charset=UTF-8",
+    "digest": "sha-256=:eLVYvSNX++etUoBPs68bhmSyPbCWsd6yLSFd3iWxUr8=:",
+    "signature_input": "sig1=(\"@status\" \"content-type\" \"content-digest\" \"signature\";req);keyid=\"app-dev-v1\";alg=\"hmac-sha256\"",
+    "base": "\"@status\": 200\n\"content-type\": application/json;charset=UTF-8\n\"content-digest\": sha-256=:eLVYvSNX++etUoBPs68bhmSyPbCWsd6yLSFd3iWxUr8=:\n\"signature\";req: sig1=:a90/oYh5Tqo9ZOWI5SIePcmtB5MO1RbitLxzlfngc+I=:\n\"@signature-params\": (\"@status\" \"content-type\" \"content-digest\" \"signature\";req);keyid=\"app-dev-v1\";alg=\"hmac-sha256\"",
+    "signature": "sig1=:NZQM/Js19uY9tN3rDZH7bww2FyCc9ODomDTxI0i9syo=:"
+  }
+}
