@@ -87,6 +87,7 @@ impl BackchannelClient {
         // Explicit settings also apply when another dependency enables
         // additional reqwest features through Cargo feature unification.
         let mut builder = Client::builder()
+            .user_agent(concat!("yaaf-id-client/", env!("CARGO_PKG_VERSION")))
             .use_rustls_tls()
             .https_only(true)
             .no_proxy()
