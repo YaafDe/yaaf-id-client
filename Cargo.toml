@@ -1,0 +1,8 @@
+[package]
+name = "yaaf-id-client"
+version = "0.1.0-dev"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+description = "Rust client for the YAAF ID backchannel"
+repository = "https://github.com/YaafDe/yaaf-id-client"
