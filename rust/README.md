@@ -6,14 +6,16 @@ Run the commands below from the repository root.
 ## Integrating a consumer
 
 Use Rust 1.88 or newer with Tokio. Pin the reviewed client commit in your
-application's Cargo manifest and commit the updated application lockfile. For
-environments without access to the private GitHub repo, use the vendoring
-procedure below.
+application's Cargo manifest and commit the updated application lockfile.
+The public Git dependency works in CI without GitHub credentials.
 
 ```toml
 [dependencies]
-yaaf-id-client = { path = "external/yaaf-id-client" }
+yaaf-id-client = { git = "https://github.com/YaafDe/yaaf-id-client.git", rev = "3fd66bdd9816c664cbb0f893cc6c55ec30148368" }
 ```
+
+For offline builds, follow the vendoring instructions below and use
+`yaaf-id-client = { path = "external/yaaf-id-client" }` instead.
 
 Load the trusted issuer, audience, key ID and secret from deployment settings.
 Use a separate random 32-byte master key per application and environment,
